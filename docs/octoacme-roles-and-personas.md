@@ -79,3 +79,26 @@ Project Managers coordinate delivery activities, manage schedules, risks, and co
 - Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
 - Each persona can be used as a persona prompt for Copilot Spaces to shape role-specific guidance.
 
+---
+
+## Additional Personas and Roles
+
+### Business Sponsor / Executive Sponsor
+Owns the business case and desired outcomes, secures organizational support, and makes or escalates major funding and scope decisions. Partners with the Project Manager on governance and with the Product Manager on outcome alignment.
+
+### Business Analyst / Requirements Lead
+Elicits and documents stakeholder needs, acceptance criteria, and process impacts. Works with the Product Manager to refine requirements and with developers and QA to clarify expected behavior.
+
+### Technical Lead / Architect
+Guides technical approach, architecture, and engineering trade-offs. Collaborates with developers on implementation and with the Project Manager and Product Manager on feasibility, dependencies, and risks.
+
+### Operations / Service Owner
+Defines operational readiness, support, and service-level needs. Coordinates with the Technical Lead and QA ahead of release and with the Project Manager on transition and ownership after launch.
+
+### Security / Privacy / Compliance Reviewer
+Identifies applicable controls and risks, reviews requirements and release readiness, and partners with the Technical Lead, QA, and Operations / Service Owner to address findings.
+
+### Change Manager / Communications Lead
+Plans stakeholder communications, training, and adoption. Coordinates with the Project Manager and Product Manager to prepare affected users and gather feedback.
+
+
